@@ -1,6 +1,6 @@
 ## Preliminaries
 
-The following are fixed parameters that were created in were [created in ResultAnalyzer.analyze()](https://github.com/Baltasarq/blob/src/com/devbaltasarq/corvarjar/ResultAnalyzer.java).
+The following are constants and methods [were created in ResultAnalyzer.analyze()](https://github.com/Baltasarq/CorvarJar/blob/master/src/com/devbaltasarq/corvarjar/ResultAnalyzer.java).
 
 - a1, a2 and a3, all 1 at this stage. These are reserved for future use in case we need to give more weight to one of the factors.
 
