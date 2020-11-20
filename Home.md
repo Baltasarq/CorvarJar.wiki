@@ -8,8 +8,7 @@ The next methods were created to allow the calculation of the stress level.
    /** Main analysis method */
    public void analyze();
 
-    /** Calculates the stress level, resulting in a value 
-      * between -1 (or less) and 1 (or more). */
+    /** Calculates the stress level. */
    private void calculateStress();
 
    /** @return the calculated stress index. */
