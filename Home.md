@@ -32,7 +32,7 @@ Once an instance of **ResultAnalyzer**, has been created, just call **ResultAnal
 ResultAnalyzer analyzer = new ResultAnalyzer( "result_data.json" );
 
 analyzer.analyze();
-float stressLevel = analyzer.getProbeStress();
+float probeStress = analyzer.getProbeStress();
 ```
 
 Values obtained from **ResultAnalyzer**.*getProbeStress()* are in a range of 0..1. A value greater than 0.5 indicates stress.
